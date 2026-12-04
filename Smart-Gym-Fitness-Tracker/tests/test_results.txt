@@ -1,0 +1,30 @@
+test_daily_volume_combines_exercises (__main__.TestAnalysis.test_daily_volume_combines_exercises) ... ok
+test_daily_volume_empty_day (__main__.TestAnalysis.test_daily_volume_empty_day) ... ok
+test_empty_recommendation (__main__.TestAnalysis.test_empty_recommendation) ... ok
+test_empty_summary_does_not_divide_by_zero (__main__.TestAnalysis.test_empty_summary_does_not_divide_by_zero) ... ok
+test_five_training_days_trigger_recovery_rule (__main__.TestAnalysis.test_five_training_days_trigger_recovery_rule) ... ok
+test_volume_spike_rule (__main__.TestAnalysis.test_volume_spike_rule) ... ok
+test_weekly_summary_counts_distinct_days (__main__.TestAnalysis.test_weekly_summary_counts_distinct_days) ... ok
+test_weekly_summary_excludes_old_records (__main__.TestAnalysis.test_weekly_summary_excludes_old_records) ... ok
+test_bad_csv_row_is_skipped (__main__.TestFileHandling.test_bad_csv_row_is_skipped) ... ok
+test_csv_append_and_reload (__main__.TestFileHandling.test_csv_append_and_reload) ... ok
+test_csv_appends_multiple_records (__main__.TestFileHandling.test_csv_appends_multiple_records) ... ok
+test_missing_file_returns_empty_list (__main__.TestFileHandling.test_missing_file_returns_empty_list) ... ok
+test_add_workout_saves_record (__main__.TestProgramFlow.test_add_workout_saves_record) ... ok
+test_invalid_menu_option_is_handled (__main__.TestProgramFlow.test_invalid_menu_option_is_handled) ... ok
+test_invalid_numeric_input_reprompts (__main__.TestProgramFlow.test_invalid_numeric_input_reprompts) ... ok
+test_view_records_displays_sample (__main__.TestProgramFlow.test_view_records_displays_sample) ... ok
+test_bodyweight_entry_has_zero_external_volume (__main__.TestWorkoutSession.test_bodyweight_entry_has_zero_external_volume) ... ok
+test_calculate_volume_function (__main__.TestWorkoutSession.test_calculate_volume_function) ... ok
+test_reject_empty_exercise (__main__.TestWorkoutSession.test_reject_empty_exercise) ... ok
+test_reject_infinite_weight (__main__.TestWorkoutSession.test_reject_infinite_weight) ... ok
+test_reject_invalid_date (__main__.TestWorkoutSession.test_reject_invalid_date) ... ok
+test_reject_negative_weight (__main__.TestWorkoutSession.test_reject_negative_weight) ... ok
+test_reject_zero_reps (__main__.TestWorkoutSession.test_reject_zero_reps) ... ok
+test_reject_zero_sets (__main__.TestWorkoutSession.test_reject_zero_sets) ... ok
+test_volume_calculation (__main__.TestWorkoutSession.test_volume_calculation) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.004s
+
+OK
